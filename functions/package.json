@@ -22,7 +22,7 @@
     "openai": "^4.20.0",
     "pdf-parse": "^1.1.1",
     "slashgpt": "https://github.com/isamu/slashgpt-js.git",
-    "yaml": "^2.3.4"
+    "yaml": "^2.8.3"
   },
   "devDependencies": {
     "@typescript-eslint/eslint-plugin": "^6.4.1",
